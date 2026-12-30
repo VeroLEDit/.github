@@ -26,4 +26,4 @@
 
 - **Web:** [veroled.it](https://veroled.it) · [veroled.com](https://veroled.com) · [verotek.io](https://verotek.io)
 - **Email:** info@veroled.it · **Telefono & WhatsApp Business:** +39 081 1802 5300
-- **Canali:** [LinkedIn](https://www.linkedin.com/company/veroled) · [Instagram](https://www.instagram.com/veroled.it) · [Facebook](https://www.facebook.com/veroled.it) · [YouTube](https://www.youtube.com/@veroled) · [X](https://x.com/veroled_com) · [TikTok](https://www.tiktok.com/@veroled.com)
+- **Canali:** [LinkedIn](https://www.linkedin.com/company/veroled) · [Instagram](https://www.instagram.com/veroled.it) · [Facebook](https://www.facebook.com/veroled.it) · [YouTube](https://www.youtube.com/@veroled) · [X](https://x.com/veroled_com) · [TikTok](https://www.tiktok.com/@veroled.com) · [Pinterest](https://www.pinterest.com/veroledit/)
